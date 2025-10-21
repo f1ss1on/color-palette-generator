@@ -1,0 +1,52 @@
+// =========================
+// Variables
+// =========================
+$font-stack: 'Poppins', sans-serif;
+$bg-gradient: radial-gradient(circle at top, #0a0f1a, #04060a);
+$primary-gradient: linear-gradient(90deg, #00bfff, #42e695);
+$text-light: #fff;
+$text-muted: rgba(255, 255, 255, 0.6);
+$glass-bg: rgba(255, 255, 255, 0.08);
+$glass-border: rgba(255, 255, 255, 0.25);
+$transition: all 0.3s ease;
+$radius: 0.8rem;
+$shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+
+// Responsive
+$mobile-break: 600px;
+
+// =========================
+// Mixins
+// =========================
+@mixin glass-card {
+  background: $glass-bg;
+  backdrop-filter: blur(10px);
+  border-radius: $radius;
+  box-shadow: $shadow;
+  border: 1px solid $glass-border;
+  transition: $transition;
+}
+
+@mixin button-style($bg, $color: #fff) {
+  background: $bg;
+  color: $color;
+  padding: 0.8rem 1.6rem;
+  border: none;
+  border-radius: $radius;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  letter-spacing: 0.3px;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 191, 255, 0.3);
+    opacity: 0.95;
+  }
+
+  &:active {
+    transform: translateY(0);
+    opacity: 0.8;
+  }
+}
